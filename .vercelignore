@@ -13,3 +13,18 @@ tests
 .prettierignore
 .pretterrc.json
 codecov.yml
+
+# Include only the live counter handler, renderer, template, and artwork from the profile.
+profile_card/**
+!profile_card/api/
+!profile_card/api/profile_views.py
+!profile_card/scripts/
+!profile_card/scripts/render_cards.py
+!profile_card/scripts/render_views.py
+!profile_card/scripts/view_counter.py
+!profile_card/resource/
+!profile_card/resource/templates/
+!profile_card/resource/templates/profile-views.svg
+!profile_card/resource/artwork/
+!profile_card/resource/artwork/profile-views/
+!profile_card/resource/artwork/profile-views/*

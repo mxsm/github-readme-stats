@@ -1,0 +1,4 @@
+[submodule "profile_card"]
+	path = profile_card
+	url = https://github.com/mxsm/mxsm.git
+	shallow = true
